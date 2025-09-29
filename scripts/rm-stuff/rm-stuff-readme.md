@@ -78,7 +78,7 @@ Use at your own risk.
 
 ---
 
-## 📦 Part of [DevKitX](https://github.com/your-username/DevKitX)
+## 📦 Part of [DevKitX](https://github.com/Pawardevelops/DevKitX)
 
 A growing toolbox of scripts to clean, optimize, and automate your development environment on macOS.
 
