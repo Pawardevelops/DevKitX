@@ -1,3 +1,7 @@
+
+---
+
+````markdown
 # 🧹 macOS Dev Cleanup Script 🚀
 
 A powerful, interactive developer cleanup script for macOS that reclaims disk space by removing temporary files, caches, and unused development artifacts — **without touching your personal code or data**.
@@ -37,3 +41,46 @@ Make the script executable:
 
 ```bash
 chmod +x dev-clean.sh
+````
+
+Run the script:
+
+```bash
+./dev-clean.sh
+```
+
+Follow the interactive prompts.
+
+---
+
+## 💬 Notes
+
+* 💡 This script is ideal for freeing up space before backups, upgrades, or CI/CD issues.
+* 🗑️ **Don’t forget to empty your Trash after running** to reclaim actual disk space.
+* ⚠️ Use wisely — especially the **Xcode** and **Android SDK** sections, which remove build artifacts that may take time to restore.
+
+---
+
+## 🧪 Tested On
+
+* ✅ macOS 12+ (Monterey, Ventura, Sonoma)
+* ✅ Docker (with BuildKit support)
+* ✅ Homebrew
+* ✅ Android Studio
+* ✅ Xcode
+* ✅ VS Code
+
+---
+
+## 📎 License
+
+This script is open for **personal and team use**.
+Attribution welcome but not required.
+Use at your own risk.
+
+---
+
+## 📦 Part of [DevKitX](https://github.com/your-username/DevKitX)
+
+A growing toolbox of scripts to clean, optimize, and automate your development environment on macOS.
+
