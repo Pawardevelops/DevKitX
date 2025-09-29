@@ -1,7 +1,5 @@
 
----
 
-````markdown
 # 🧹 macOS Dev Cleanup Script 🚀
 
 A powerful, interactive developer cleanup script for macOS that reclaims disk space by removing temporary files, caches, and unused development artifacts — **without touching your personal code or data**.
